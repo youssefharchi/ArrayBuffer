@@ -1,0 +1,28 @@
+{
+  "name": "array-buffer",
+  "version": "1.0.0",
+  "description": "Useful array utility functions for JavaScript/TypeScript developers",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "array",
+    "utilities",
+    "helpers",
+    "typescript",
+    "javascript",
+    "functional",
+    "collection"
+  ],
+  "author": "",
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist"
+  ]
+}
